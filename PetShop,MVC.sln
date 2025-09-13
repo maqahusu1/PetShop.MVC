@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShopmm", "PetShop\PetShopmm.csproj", "{890E5632-1891-4AD1-BB85-638F6C5244CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShop.DAL", "PetShop,DAL\PetShop.DAL.csproj", "{1560E939-6BA0-481C-B68D-28DFEEE0BDF6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{890E5632-1891-4AD1-BB85-638F6C5244CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{890E5632-1891-4AD1-BB85-638F6C5244CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{890E5632-1891-4AD1-BB85-638F6C5244CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{890E5632-1891-4AD1-BB85-638F6C5244CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1560E939-6BA0-481C-B68D-28DFEEE0BDF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1560E939-6BA0-481C-B68D-28DFEEE0BDF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1560E939-6BA0-481C-B68D-28DFEEE0BDF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1560E939-6BA0-481C-B68D-28DFEEE0BDF6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5233E372-5311-4A2C-9F29-627A238C710F}
+	EndGlobalSection
+EndGlobal
